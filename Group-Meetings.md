@@ -3,7 +3,7 @@
 
 ***
 ## 2/6/2024 In-Person
-### Attendees: Bryan Lor, Jessee Horton, Mohommad Sulaiman, Rory Lange
+#### Attendees: Bryan Lor, Jessee Horton, Mohommad Sulaiman, Rory Lange
      
 ### Objective: Quick meeting to cover the basis of setting up the project
 - Bryan showed a quick overview of how to set up the project on your local desktop.
@@ -13,7 +13,7 @@
 
 ***
 ## 2/4/2024 Virtual
-**Attendees:** Bryan Lor, Jessee Horton, Mohommad Sulaiman, Rory Lange, Kassem Ataya, Safin Hossain
+#### Attendees: Bryan Lor, Jessee Horton, Mohommad Sulaiman, Rory Lange, Kassem Ataya, Safin Hossain
      
 ### Objective: Review the stack's workflow and outline initial steps to develop a quick tech demo
 - Discussed the properties of Firebase and how we can utilize its storage and load 3D models directly from its storage.
@@ -26,7 +26,7 @@
 
 ***
 ## 1/25/2024 In-Person
-### Attendees: Bryan Lor, Jessee Horton, Mohommad Sulaiman, Rory Lange  
+#### Attendees: Bryan Lor, Jessee Horton, Mohommad Sulaiman, Rory Lange  
 **Note:** Safin and Kassem were not added to the group at the time  
     
 ### Objective: Discussed overview of the project and the goals to achieve. 
@@ -41,7 +41,7 @@
 <!--- Template For Meetings
 ***
 ## {DATE} In-Person/Virtual
-### Attendees: Bryan Lor, Jessee Horton, Mohommad Sulaiman, Rory Lange, Kassem Ataya, Safin Hossain
+#### Attendees: Bryan Lor, Jessee Horton, Mohommad Sulaiman, Rory Lange, Kassem Ataya, Safin Hossain
      
 ### Objective: 
 - 
