@@ -16,7 +16,7 @@
 #### Attendees: Bryan Lor, Jessee Horton, Mohommad Sulaiman, Rory Lange, Kassem Ataya, Safin Hossain
      
 ### Objective: Review the stack's workflow and outline initial steps to develop a quick tech demo
-- Discussed the properties of Firebase and how we can utilize its storage and load 3D models directly from its storage.
+- Discussed the properties of Firebase and how we can utilize its storage to load 3D models directly from the backend.
 - Discussed the options we have when finding an AR solution, we can either integrate Unity or use ReactNative AR libraries.
     - If ReactNative + Unity has limited ways to communicate between the applications, we can take the ReactNative AR approach. Will have to create early tests to understand its limitations.
 - Bryan and Jessee will begin to set up a quick Unity AR Demo.
