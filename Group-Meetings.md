@@ -23,6 +23,7 @@
 - Kassem will look into creating a quick tech demo to understand what ReactNative + Unity can achieve. 
 - Bryan will set up the base project for everyone to clone and use in development.
 - Finished coming up with software requirements and issued them in GitHub.
+- Agreed to meet on Tuesdays after the lecture for a quick standup/group meeting.
 
 ***
 ## 1/25/2024 In-Person
