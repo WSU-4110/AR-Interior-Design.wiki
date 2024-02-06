@@ -3,8 +3,7 @@
 
 ***
 ## Date
-#### Attendees: 
-### StandUp TLDR
+##### StandUp TLDR
 > **Bryan Lor**
 > - Did blah blah 
      
@@ -30,8 +29,7 @@
 <!--- Template for Standups Below
 ***
 ## Date
-#### Attendees: 
-### StandUp TLDR
+##### StandUp TLDR
 > **Bryan Lor**
 > - Did blah blah 
      
