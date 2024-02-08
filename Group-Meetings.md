@@ -1,5 +1,16 @@
 # Group Meetings
 <!--- Meetings go under this (New to Old from Top to Bottom) --->
+***
+## 2/8/2024 In-Person
+#### Attendees: Bryan Lor, Jessee Horton, Mohommad Sulaiman, Rory Lange, Kassem Ataya
+     
+### Objective: Quick meeting to cover the basis of setting up the project
+- We will first show login page and then have the option to continue without signing in.
+
+- Bryan will implement the Authentication for log in/out, and also create mockup UI 
+- Rory will create the catalog browsing page
+- Mohommad will create the product details page
+- Jesse will focus on implementing the unity transformations and rotation in AR
 
 ***
 ## 2/6/2024 In-Person
