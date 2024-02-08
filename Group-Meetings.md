@@ -4,7 +4,7 @@
 ## 2/8/2024 In-Person
 #### Attendees: Bryan Lor, Jessee Horton, Mohommad Sulaiman, Rory Lange, Kassem Ataya
      
-### Objective: Quick meeting to cover the basis of setting up the project
+### Objective: Assigning Sprint 1 Tasks 
 - We will first show login page and then have the option to continue without signing in.
 
 - Bryan will implement the Authentication for log in/out, and also create mockup UI 
