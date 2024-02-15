@@ -1,6 +1,16 @@
 # Group Meetings
 <!--- Meetings go under this (New to Old from Top to Bottom) --->
 ***
+## 2/13/2024 In-Person
+#### Attendees: Bryan Lor, Jessee Horton, Rory Lange, Kassem Ataya
+     
+### Objective: Quick update on UI layout and implimentations
+- Bryan showcased mockup UI for the application intro, login, and items catalog tab.
+- Rory has continued working on the items catalog page and learning ReactNative
+- Jesse will continue working on adding item rotation and transformations in AR
+- Kassem will try to connect the backend, may have Bryan take over if needed
+
+***
 ## 2/8/2024 In-Person
 #### Attendees: Bryan Lor, Jessee Horton, Mohommad Sulaiman, Rory Lange, Kassem Ataya
      
