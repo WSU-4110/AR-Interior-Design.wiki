@@ -2,9 +2,19 @@
 <!--- Meetings go under this (New to Old from Top to Bottom) --->
 ***
 ## 2/13/2024 In-Person
+#### Attendees: Bryan Lor, Jessee Horton, Mohommad Sulaiman, Rory Lange, Kassem Ataya, Safin Hossain
+     
+### Objective: Continue working on tasks 
+- Helped fix setup issues with Kassem and first-time setup with Safin
+- Attempted to fix merge conflicts on Mohammad's branch
+- Rory made good progress with the card page, and will be creating a PR to main soon
+- Bryan will take over the backend and set up connections
+
+***
+## 2/13/2024 In-Person
 #### Attendees: Bryan Lor, Jessee Horton, Rory Lange, Kassem Ataya
      
-### Objective: Quick update on UI layout and implimentations
+### Objective: Quick update on UI layout and implementations
 - Bryan showcased mockup UI for the application intro, login, and items catalog tab.
 - Rory has continued working on the items catalog page and learning ReactNative
 - Jesse will continue working on adding item rotation and transformations in AR
