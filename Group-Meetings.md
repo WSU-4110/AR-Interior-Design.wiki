@@ -1,6 +1,34 @@
 # Group Meetings
 <!--- Meetings go under this (New to Old from Top to Bottom) --->
 ***
+## 2/22/2024 In-Person
+#### Attendees: Bryan Lor, Jessee Horton, Mohommad Sulaiman, Rory Lange, Kassem Ataya
+     
+### Objective: Discussing progress for Sprint 2
+- Considered options for integrating Unity to React Native, not many options but we should consider what one would be best to use
+- Discussed progress with backend in React Native
+- Sign in page UI completed
+- Prepare backend plan for stores and items 
+
+
+***
+## 2/20/2024 In-Person
+#### Attendees: Bryan Lor, Jessee Horton, Mohommad Sulaiman, Rory Lange, Kassem Ataya
+     
+### Objective: Planning future work 
+- Discussed roles going forward and how they may change with work that needs to be done throughout the app.
+- Planned features for next sprint, what we want to present, what can be backlogged, where we need more attention
+- Discussed setting up backend for pages within frontend.
+***
+## 2/15/2024 In-Person
+#### Attendees: Bryan Lor, Jessee Horton, Mohommad Sulaiman, Rory Lange, Kassem Ataya
+     
+### Objective: Continue working on tasks 
+- Rory finished cart page, merged with main
+- Discussed item pages, consulted mockups for design of frontend
+- Backend design finalized, will be implementing signin page shortly
+- discussed how backend will connect to other parts of frontend
+***
 ## 2/13/2024 In-Person
 #### Attendees: Bryan Lor, Jessee Horton, Mohommad Sulaiman, Rory Lange, Kassem Ataya, Safin Hossain
      
