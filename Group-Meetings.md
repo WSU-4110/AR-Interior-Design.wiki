@@ -1,5 +1,24 @@
 # Group Meetings
 <!--- Meetings go under this (New to Old from Top to Bottom) --->
+
+***
+## 4/18/2024 In-Person
+#### Attendees: Bryan Lor, Jessee Horton, Mohommad Sulaiman, Rory Lange, Kassem Ataya
+     
+### Objective: Final Sprint Presentation
+- Rory, Jessee, Mohammad, Bryan focused on planning presentation
+- Final commits and merging before presentation
+- scrapped viroAR idea, does not work with expo
+
+***
+## 2/13/2024 In-Person
+#### Attendees: Bryan Lor, Jessee Horton, Mohommad Sulaiman, Rory Lange, Kassem Ataya, Safin Hossain
+     
+### Objective: Continue working on tasks 
+- Helped fix setup issues with Kassem and first-time setup with Safin
+- Attempted to fix merge conflicts on Mohammad's branch
+- Rory made good progress with the card page, and will be creating a PR to main soon
+- Bryan will take over the backend and set up connections
 ***
 ## 2/22/2024 In-Person
 #### Attendees: Bryan Lor, Jessee Horton, Mohommad Sulaiman, Rory Lange, Kassem Ataya
