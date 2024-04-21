@@ -6,7 +6,7 @@
 #### Attendees: Bryan Lor, Jessee Horton, Mohommad Sulaiman, Rory Lange, Kassem Ataya
      
 ### Objective: Final Sprint Presentation
-- Rory, Jessee, Mohammad, Bryan focused on planning presentation
+- Rory, Jessee, Mohammad, Bryan, Kassem focused on planning presentation
 - Final commits and merging before presentation
 - scrapped viroAR idea, does not work with expo
 
