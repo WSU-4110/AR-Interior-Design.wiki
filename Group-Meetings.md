@@ -32,6 +32,7 @@
 #### Attendees: Bryan Lor, Jessee Horton, Mohammad Sulaiman, Rory Lange, Kassem Ataya
 - Group collectively continues to work on integration and look for different methods
 - At a loss, Jessee sends email asking professor and TA for guidance
+- Rest of the group looks into ViroAR integration
 
 ***
 ## 4/2/2024 In-Person
