@@ -11,7 +11,30 @@
 - scrapped viroAR idea, does not work with expo
 
 ***
-## 3/28/2024 In-Person
+## 4/16/2024 In-Person
+#### Attendees: Bryan Lor, Jessee Horton, Mohammad Sulaiman, Rory Lange, Kassem Ataya
+- Due to time constraints, group agrees to cut their losses and present what they have
+
+
+***
+## 4/11/2024 In-Person
+#### Attendees: Bryan Lor, Jessee Horton, Mohammad Sulaiman, Rory Lange, Kassem Ataya
+- Group speaks with TA and gives us permission to keep them separate app.
+
+***
+## 4/9/2024 In-Person
+#### Attendees: Bryan Lor, Jessee Horton, Mohammad Sulaiman, Rory Lange, Kassem Ataya
+- Jessee reports not getting a reply from either
+- Group collectively works on integration
+
+***
+## 4/4/2024 In-Person
+#### Attendees: Bryan Lor, Jessee Horton, Mohammad Sulaiman, Rory Lange, Kassem Ataya
+- Group collectively continues to work on integration and look for different methods
+- At a loss, Jessee sends email asking professor and TA for guidance
+
+***
+## 4/2/2024 In-Person
 #### Attendees: Bryan Lor, Jessee Horton, Mohammad Sulaiman, Rory Lange, Kassem Ataya
 - Jessee continues to work on Android integration to no avail and begins to look at different methods
 - Bryan and Mohammad continues to work on iOS integration
