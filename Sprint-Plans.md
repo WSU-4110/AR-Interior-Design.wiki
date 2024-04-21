@@ -5,7 +5,15 @@
 ***
 Objective for sprint 1 was for members of the group to set up a concept and skeleton of the app that we will build off of in future sprints, this provides a framework for the app that we will build in future sprints.
 
-### Requirements to meet during this sprint
+### Requirements met this sprint
+
+1. FR20: Item Details Page
+2. FR1: Placing virtual products in their environment
+3. FR6: Product Catalog/Store UI navigation
+4. FR8: Redirect to the main page after login.
+5. FR4: Virtual product data base
+6. FR3: Customer Log In/Out
+7. FR12: Create an Account
 
 
 
