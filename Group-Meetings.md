@@ -11,6 +11,16 @@
 - scrapped viroAR idea, does not work with expo
 
 ***
+## 2/15/2024
+#### Attendees: Bryan Lor, Jessee Horotn, Mohommad Sulaiman, Rory Lange, Kassem Ataya
+
+### Objective: Continue working on tasks
+- Jessee continued to work on Unity features as far as getting multiple items in the scene view.
+- Discussed different ways to integrate Expo Native with Unity for iOS.
+- Firebase integration progress
+
+
+***
 ## 2/13/2024 In-Person
 #### Attendees: Bryan Lor, Jessee Horton, Mohommad Sulaiman, Rory Lange, Kassem Ataya, Safin Hossain
      
