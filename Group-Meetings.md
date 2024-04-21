@@ -20,12 +20,14 @@
 ## 4/11/2024 In-Person
 #### Attendees: Bryan Lor, Jessee Horton, Mohammad Sulaiman, Rory Lange, Kassem Ataya
 - Group speaks with TA and gives us permission to keep them separate app.
+- Rest of the group tries to resolve viroAR errors
 
 ***
 ## 4/9/2024 In-Person
 #### Attendees: Bryan Lor, Jessee Horton, Mohammad Sulaiman, Rory Lange, Kassem Ataya
 - Jessee reports not getting a reply from either
 - Group collectively works on integration
+- Rest of the group tries to resolve viroAR errors
 
 ***
 ## 4/4/2024 In-Person
