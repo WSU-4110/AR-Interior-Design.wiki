@@ -11,6 +11,13 @@
 - scrapped viroAR idea, does not work with expo
 
 ***
+## 3/19/2024 In-Person
+#### Attendees: Bryan Lor, Jessee Horton, Mohammad Sulaiman, Rory Lange, Kassem Ataya
+- Group discusses our Spring Break Progress
+- We continue to have issues with the integration, after each error gets resolved, another one pops up
+- Bryan suggests to move away from Unity, due to the problem with integration. Jessee refuses because of the work he did on the Unity side.
+
+***
 ## 3/7/2024 In-Person
 #### Attendees: Bryan Lor, Jessee Horton, Mohammad Sulaiman, Rory Lange, Kassem Ataya
 - The group plans to take Spring Break and reconvene afterwards on our progress.
@@ -29,7 +36,7 @@
 ## 2/28/2024 In-Person
 #### Attendees: Bryan Lor, Jessee Horton, Mohammad Sulaiman, Rory Lange, Kassem Ataya
 - Discussed errors brought up from Mohammad from using React Native Unity.
-- Brian suggests looking for avenues besides Unity. Jessee refuses.
+- Bryan suggests looking for avenues besides Unity. Jessee refuses.
 - React Native gets worked on
 
 ***
@@ -43,7 +50,7 @@
 ## 2/22/2024 In-Person
 #### Attendees: Bryan Lor, Jessee Horton, Mohammad Sulaiman, Rory Lange, Kassem Ataya
 - Multiple items on Unity build begins
-- Decided on using <1st integration method>
+- Decided on using React Native Unity
 
 ***
 ## 2/20/2024 In-Person
