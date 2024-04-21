@@ -1,8 +1,52 @@
 # StandUps
 <!--- Standups go under here, Goal is to meet twice a week --->
+***
+## 4/18/24
+##### StandUp - Bryan Lor, Jessee Horton, Mohammad Sulaiman, RoryLange
+**Bryan Lor**
+- Gave up on Unity integration and third party AR solutions as they were not working and took too much time.
+- Prioritized fixing bugs and cleaning up issues within the application and backend.
+     
+**Jessee Horton**
+- Was unable to get LeanTouch integrated into unity project for item rotations and transitions.
+  
+**Kassem Ataya**
+- Finished search/filter bar functionality.
+  
+**Mohammad Sulaiman**
+- Retouched up the UI for item card and shopping cart pages.
+    
+**Rory Lange**
+- Ran a complete testing session on application and was able to point out bugs and flaws within the program which was fixed by Bryan 
+    
+**16th**
+- N/A
 
 ***
-## 1/4/24
+## 4/11/24
+##### StandUp - Bryan Lor, Jessee Horton, Mohammad Sulaiman, RoryLange
+**Bryan Lor**
+- Tried to integrate a 3rd party solution `viroAR` into the project but was not able to build onto Android due to a duplicate dependency with google arcore and arcore_client libraries. Researched and was unable to find solutions to the rare error, it is likely that the project configurations are corrupted or not compatible.
+- Attempted to build out the unity integration onto Android as well but ran into the same issue with dupllicate google arcore and arcore_client library within Gradle.
+     
+**Jessee Horton**
+- Continued to work on finishing Unity functionality for item transition and rotations.
+  
+**Kassem Ataya**
+- Got an early version of the search/filter bar functionality working but needed more time to fix some bugs with it.
+  
+**Mohammad Sulaiman**
+- Flushed out and fully finished the shopping cart functionality and its backend connectivity. 
+- Tried following different documentation on potential fixes for the iOS XCode project deployment errors but was not yet successful.
+    
+**Rory Lange**
+- Prioritized finding compatible unit test frameworks and wrote out unit tests.
+    
+**16th**
+- N/A
+
+***
+## 4/4/24
 ##### StandUp - Bryan Lor, Jessee Horton, Mohammad Sulaiman, RoryLange
 **Bryan Lor**
 - Began using alternative react native libaries which ended up failing due to not being compatible with Expo framework.
