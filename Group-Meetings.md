@@ -11,6 +11,21 @@
 - scrapped viroAR idea, does not work with expo
 
 ***
+## 3/26/2024 In-Person
+#### Attendees: Bryan Lor, Jessee Horton, Mohammad Sulaiman, Rory Lange, Kassem Ataya
+- Jessee continues works on Android integration
+- Bryan and Mohammad works on iOS integration
+- Rory starts to work out the glitches with the item cart
+- Kassem continues work on the search bar and other firebase features
+
+***
+## 3/21/2024 In-Person
+#### Attendees: Bryan Lor, Jessee Horton, Mohammad Sulaiman, Rory Lange, Kassem Ataya
+- Bryan, Rory, and Mohammad makes more progress on integration for iOS, but still haven't figured it out.
+- Being the only member in the group with an Android device, Jessee halts his work on the Unity app to help with integration
+- Kassemm continues work on the search function
+
+***
 ## 3/19/2024 In-Person
 #### Attendees: Bryan Lor, Jessee Horton, Mohammad Sulaiman, Rory Lange, Kassem Ataya
 - Group discusses our Spring Break Progress
