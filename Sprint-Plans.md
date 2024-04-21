@@ -4,6 +4,15 @@
 ## Sprint 1
 Objective for sprint 1 was for members of the group to set up a concept and skeleton of the app that we will build off of in future sprints, this provides a framework for the app that we will build in future sprints.
 
+### Roles by member
+
+Bryan Lor - Login screen, mock functionality
+Rory Lange - Catalog page, mock items details page
+Jessee Horton - Setup unity, obtain working demo
+Kassem Ataya - Start setting up backend
+Mohammad Sulaiman - Various frontend components
+Safin Hossain - Mock cart page
+
 ### Requirements met this sprint
 
 1. FR20: Item Details Page
