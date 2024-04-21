@@ -4,7 +4,7 @@
 1. **Kassem Ataya**: Responsible for managing Firebase.
 2. **Bryan Lor**: Tasked with setting up screen orientation and user authentication.
 3. **Jessee Horton**: Leading the development of the Unity AR build.
-4. **Mohammad Sulaiman**: Focused on UI development and constructing the cart view.
+4. **Mohammad Sulaiman**: Focused on UI development and constructing the Item Information page.
 5. **Rory Lange**: Managing card orientation and contributing to various other features.
 
 ## Sprint 2 Progress
@@ -13,7 +13,7 @@
 1. **Kassem Ataya**: Transitioning database management to Bryan, while also spearheading the implementation of the search feature—a complex component aimed at enhancing user experience.
 2. **Bryan Lor**: Managing the Firebase database and conducting research on integrating Unity with Expo.
 3. **Jessee Horton**: Continuously developing the Unity camera application and conducting research on integrating Unity with Expo.
-4. **Mohammad Sulaiman**: Advancing the cart feature and conducting research on integrating Unity with Expo.
+4. **Mohammad Sulaiman**: Creating the cart feature and conducting research on integrating Unity with Expo.
 5. **Rory Lange**: Enhancing the project's UI, addressing screen orientation errors, and conducting research on integrating Unity with Expo.
 
 ## Sprint 3 Reflection
@@ -22,7 +22,7 @@
 1. **Kassem Ataya**: Successfully implemented the search feature.
 2. **Bryan Lor**: Completed database setup and user authentication functionalities.
 3. **Jessee Horton**: Successfully developed the Unity project.
-4. **Mohammad Sulaiman**: Completed the cart feature.
+4. **Mohammad Sulaiman**: Finalized the Cart and Item-Info Pages.
 5. **Rory Lange**: Finalized the card gallery feature.
 
 Throughout the project, each team member has demonstrated professionalism and proficiency in their assigned tasks, contributing to the overall success of the endeavor.
