@@ -3,7 +3,7 @@
 
 ***
 ## 4/18/2024 In-Person
-#### Attendees: Bryan Lor, Jessee Horton, Mohommad Sulaiman, Rory Lange, Kassem Ataya
+#### Attendees: Bryan Lor, Jessee Horton, Mohammad Sulaiman, Rory Lange, Kassem Ataya
      
 ### Objective: Final Sprint Presentation
 - Rory, Jessee, Mohammad, Bryan, Kassem focused on planning presentation
@@ -11,35 +11,50 @@
 - scrapped viroAR idea, does not work with expo
 
 ***
+## 3/7/2024 In-Person
+#### Attendees: Bryan Lor, Jessee Horton, Mohammad Sulaiman, Rory Lange, Kassem Ataya
+- The group plans to take Spring Break and reconvene afterwards on our progress.
+- Jessee is spruce up the Unity application
+- Bryan, Mohammad, and Rory will look into the integration errors for iOS
+- Kassem will work on the search bar
+
+***
+## 3/5/2024 In-Person
+#### Attendees: Bryan Lor, Jessee Horton, Mohammad Sulaiman, Rory Lange, Kassem Ataya
+- Jessee completes adding multiple items to Unity
+- Kassem and Rory works on completing the item cart
+- Brian and Mohommad works on the integration for iOS.
+
+***
 ## 2/28/2024 In-Person
-#### Attendees: Bryan Lor, Jessee Horotn, Mohommad Sulaiman, Rory Lange, Kassem Ataya
+#### Attendees: Bryan Lor, Jessee Horton, Mohammad Sulaiman, Rory Lange, Kassem Ataya
 - Discussed errors brought up from Mohammad from using React Native Unity.
 - Brian suggests looking for avenues besides Unity. Jessee refuses.
 - React Native gets worked on
 
 ***
 ## 2/26/2024 In-Person
-#### Attendees: Bryan Lor, Jessee Horotn, Mohommad Sulaiman, Rory Lange, Kassem Ataya
+#### Attendees: Bryan Lor, Jessee Horton, Mohammad Sulaiman, Rory Lange, Kassem Ataya
 - Unity is closer to being able to display multiple items
 - Firebase stores items and keeps track of their brand, name, etc.
 - Jessee suggests having React Native create JSON files and have Unity read from them as a means for the apps to communicate
 
 ***
 ## 2/22/2024 In-Person
-#### Attendees: Bryan Lor, Jessee Horotn, Mohommad Sulaiman, Rory Lange, Kassem Ataya
+#### Attendees: Bryan Lor, Jessee Horton, Mohammad Sulaiman, Rory Lange, Kassem Ataya
 - Multiple items on Unity build begins
 - Decided on using <1st integration method>
 
 ***
 ## 2/20/2024 In-Person
-#### Attendees: Bryan Lor, Jessee Horotn, Mohommad Sulaiman, Rory Lange, Kassem Ataya
+#### Attendees: Bryan Lor, Jessee Horton, Mohammad Sulaiman, Rory Lange, Kassem Ataya
 - Unity implementations got pushed back due to other class projects.
 - Brainstorming which items to add to the item page
 - Again, finding a good tool to do the integration
 
 ***
 ## 2/15/2024 In-Person
-#### Attendees: Bryan Lor, Jessee Horotn, Mohommad Sulaiman, Rory Lange, Kassem Ataya
+#### Attendees: Bryan Lor, Jessee Horton, Mohammad Sulaiman, Rory Lange, Kassem Ataya
 
 ### Objective: Continue working on tasks
 - Jessee continued to work on Unity features as far as getting multiple items in the scene view.
@@ -49,7 +64,7 @@
 
 ***
 ## 2/13/2024 In-Person
-#### Attendees: Bryan Lor, Jessee Horton, Mohommad Sulaiman, Rory Lange, Kassem Ataya, Safin Hossain
+#### Attendees: Bryan Lor, Jessee Horton, Mohammad Sulaiman, Rory Lange, Kassem Ataya, Safin Hossain
      
 ### Objective: Continue working on tasks 
 - Helped fix setup issues with Kassem and first-time setup with Safin
@@ -58,7 +73,7 @@
 - Bryan will take over the backend and set up connections
 ***
 ## 2/22/2024 In-Person
-#### Attendees: Bryan Lor, Jessee Horton, Mohommad Sulaiman, Rory Lange, Kassem Ataya
+#### Attendees: Bryan Lor, Jessee Horton, Mohammad Sulaiman, Rory Lange, Kassem Ataya
      
 ### Objective: Discussing progress for Sprint 2
 - Considered options for integrating Unity to React Native, not many options but we should consider what one would be best to use
@@ -69,7 +84,7 @@
 
 ***
 ## 2/20/2024 In-Person
-#### Attendees: Bryan Lor, Jessee Horton, Mohommad Sulaiman, Rory Lange, Kassem Ataya
+#### Attendees: Bryan Lor, Jessee Horton, Mohammad Sulaiman, Rory Lange, Kassem Ataya
      
 ### Objective: Planning future work 
 - Discussed roles going forward and how they may change with work that needs to be done throughout the app.
@@ -77,7 +92,7 @@
 - Discussed setting up backend for pages within frontend.
 ***
 ## 2/15/2024 In-Person
-#### Attendees: Bryan Lor, Jessee Horton, Mohommad Sulaiman, Rory Lange, Kassem Ataya
+#### Attendees: Bryan Lor, Jessee Horton, Mohammad Sulaiman, Rory Lange, Kassem Ataya
      
 ### Objective: Continue working on tasks 
 - Rory finished cart page, merged with main
@@ -86,7 +101,7 @@
 - discussed how backend will connect to other parts of frontend
 ***
 ## 2/13/2024 In-Person
-#### Attendees: Bryan Lor, Jessee Horton, Mohommad Sulaiman, Rory Lange, Kassem Ataya, Safin Hossain
+#### Attendees: Bryan Lor, Jessee Horton, Mohammad Sulaiman, Rory Lange, Kassem Ataya, Safin Hossain
      
 ### Objective: Continue working on tasks 
 - Helped fix setup issues with Kassem and first-time setup with Safin
@@ -106,19 +121,19 @@
 
 ***
 ## 2/8/2024 In-Person
-#### Attendees: Bryan Lor, Jessee Horton, Mohommad Sulaiman, Rory Lange, Kassem Ataya
+#### Attendees: Bryan Lor, Jessee Horton, Mohammad Sulaiman, Rory Lange, Kassem Ataya
      
 ### Objective: Assigning Sprint 1 Tasks 
 - We will first show login page and then have the option to continue without signing in.
 
 - Bryan will implement the Authentication for log in/out, and also create mockup UI 
 - Rory will create the catalog browsing page
-- Mohommad will create the product details page
+- Mohammad will create the product details page
 - Jesse will focus on implementing the unity transformations and rotation in AR
 
 ***
 ## 2/6/2024 In-Person
-#### Attendees: Bryan Lor, Jessee Horton, Mohommad Sulaiman, Rory Lange
+#### Attendees: Bryan Lor, Jessee Horton, Mohammad Sulaiman, Rory Lange
      
 ### Objective: Quick meeting to cover the basis of setting up the project
 - Bryan showed a quick overview of how to set up the project on your local desktop.
@@ -128,7 +143,7 @@
 
 ***
 ## 2/4/2024 Virtual
-#### Attendees: Bryan Lor, Jessee Horton, Mohommad Sulaiman, Rory Lange, Kassem Ataya, Safin Hossain
+#### Attendees: Bryan Lor, Jessee Horton, Mohammad Sulaiman, Rory Lange, Kassem Ataya, Safin Hossain
      
 ### Objective: Review the stack's workflow and outline initial steps to develop a quick tech demo
 - Discussed the properties of Firebase and how we can utilize its storage to load 3D models directly from the backend.
@@ -142,7 +157,7 @@
 
 ***
 ## 1/25/2024 In-Person
-#### Attendees: Bryan Lor, Jessee Horton, Mohommad Sulaiman, Rory Lange  
+#### Attendees: Bryan Lor, Jessee Horton, Mohammad Sulaiman, Rory Lange  
 **Note:** Safin and Kassem were not added to the group at the time  
     
 ### Objective: Discussed overview of the project and the goals to achieve. 
