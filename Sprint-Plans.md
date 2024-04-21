@@ -6,12 +6,12 @@ Objective for sprint 1 was for members of the group to set up a concept and skel
 
 ### Roles by member
 
-Bryan Lor - Login screen, mock functionality
-Rory Lange - Catalog page, mock items details page
-Jessee Horton - Setup unity, obtain working demo
-Kassem Ataya - Start setting up backend
-Mohammad Sulaiman - Various frontend components
-Safin Hossain - Mock cart page
+Bryan Lor - Login screen, mock functionality <br />
+Rory Lange - Catalog page, mock items details page <br />
+Jessee Horton - Setup unity, obtain working demo <br />
+Kassem Ataya - Start setting up backend <br />
+Mohammad Sulaiman - Various frontend components <br />
+Safin Hossain - Mock cart page <br />
 
 ### Requirements met this sprint
 
