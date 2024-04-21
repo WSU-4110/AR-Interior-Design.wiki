@@ -11,6 +11,13 @@
 - scrapped viroAR idea, does not work with expo
 
 ***
+## 3/28/2024 In-Person
+#### Attendees: Bryan Lor, Jessee Horton, Mohammad Sulaiman, Rory Lange, Kassem Ataya
+- Jessee continues to work on Android integration to no avail and begins to look at different methods
+- Bryan and Mohammad continues to work on iOS integration
+- Rory and Kassem finishes the item cart
+
+***
 ## 3/26/2024 In-Person
 #### Attendees: Bryan Lor, Jessee Horton, Mohammad Sulaiman, Rory Lange, Kassem Ataya
 - Jessee continues works on Android integration
