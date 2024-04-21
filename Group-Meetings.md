@@ -11,6 +11,20 @@
 - scrapped viroAR idea, does not work with expo
 
 ***
+## 2/28/2024 In-Person
+#### Attendees: Bryan Lor, Jessee Horotn, Mohommad Sulaiman, Rory Lange, Kassem Ataya
+- Discussed errors brought up from Mohammad from using React Native Unity.
+- Brian suggests looking for avenues besides Unity. Jessee refuses.
+- React Native gets worked on
+
+***
+## 2/26/2024 In-Person
+#### Attendees: Bryan Lor, Jessee Horotn, Mohommad Sulaiman, Rory Lange, Kassem Ataya
+- Unity is closer to being able to display multiple items
+- Firebase stores items and keeps track of their brand, name, etc.
+- Jessee suggests having React Native create JSON files and have Unity read from them as a means for the apps to communicate
+
+***
 ## 2/22/2024 In-Person
 #### Attendees: Bryan Lor, Jessee Horotn, Mohommad Sulaiman, Rory Lange, Kassem Ataya
 - Multiple items on Unity build begins
@@ -30,7 +44,7 @@
 ### Objective: Continue working on tasks
 - Jessee continued to work on Unity features as far as getting multiple items in the scene view.
 - Discussed different ways to integrate Expo Native with Unity for iOS.
-- Firebase integration progress
+- Firebase integration progress continues
 
 
 ***
