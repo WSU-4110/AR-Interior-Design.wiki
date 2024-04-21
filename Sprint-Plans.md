@@ -31,6 +31,7 @@ Safin Hossain - Mock cart page <br />
 Our objective in sprint 2 was to focus on integrating the backend and populating it with data to resemble the final image of our app. This will then be used in combination with Unity to provide the AR functionality of our app.
 
 ###Roles by member
+
 Bryan Lor - Backend organization, user registration, login, logout, expo integration, favorites page <br />
 Rory Lange - Catalog page redesign to follow markups, backend integration to catalog page and items detail page <br />
 Jessee Horton - Continue with Unity functionality <br />
@@ -46,6 +47,7 @@ Mohammad Sulaiman - Items detail page redesign, backend handling, cart page with
 Our objective in sprint 3 was to place all the pieces together and combine Unity with our React Native frontend. This did not go as planned, we had many issues with expo and the only support for Unity integration was with 3rd party libraries that used outdated versions of software we utilized in our app.
 
 ###Roles by member
+
 Bryan Lor - React Native Unity integration, alternate AR systems favorites page <br />
 Rory Lange - React Native Unity integration, iOS building, Unity signing, research for alternate AR systems, frontend bug fixing and testing <br />
 Jessee Horton - Item specific operations with Unity, React Native Unity integration <br />
