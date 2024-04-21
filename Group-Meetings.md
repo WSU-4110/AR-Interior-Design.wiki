@@ -11,7 +11,14 @@
 - scrapped viroAR idea, does not work with expo
 
 ***
-## 2/15/2024
+## 2/19/2024 In-Person
+#### Attendees: Bryan Lor, Jessee Horotn, Mohommad Sulaiman, Rory Lange, Kassem Ataya
+- Unity implementations got pushed back due to other class projects.
+- Brainstorming which items to add to the item page
+- Again, finding a good tool to do the integration
+
+***
+## 2/15/2024 In-Person
 #### Attendees: Bryan Lor, Jessee Horotn, Mohommad Sulaiman, Rory Lange, Kassem Ataya
 
 ### Objective: Continue working on tasks
