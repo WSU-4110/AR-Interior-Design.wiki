@@ -35,7 +35,7 @@
 - Added the ability to place multiple different objects into unity AR project
   
 **Kassem Ataya**
-- No new updates, was unable to work on project as he was focusing on other SWE group projcet
+- Researched different AR libraries that can be utilized in the project instead of Unity. Not successful
   
 **Mohommad Sulaiman**
 - Finished items details card page linking with Rory's new changes and the backend
